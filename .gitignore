@@ -1,0 +1,40 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+*.sqlite3
+db.sqlite3
+*.log
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Static files & Assets (to avoid re-uploading large binaries unnecessarily)
+medgrid-react/public/vite.svg
+medgrid-react/src/assets/react.svg
