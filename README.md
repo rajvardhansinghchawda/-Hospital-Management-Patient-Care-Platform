@@ -592,3 +592,5 @@ For licensing inquiries, please contact the project maintainers.
 ---
 
 **Built with ❤️ for better healthcare management**
+** Design by RAJWARDHAN SINGH CHAWDA **
+
